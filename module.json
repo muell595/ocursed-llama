@@ -1,0 +1,21 @@
+{
+  "id": "ocursed-llama",
+  "title": "Ocursed Llama",
+  "description": "AI-powered cursed weapons using Ollama middleware",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "authors": [
+    {
+      "name": "Me"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/cursed-weapon.css"
+  ]
+}
