@@ -1,9 +1,12 @@
+console.log("hooks.js loaded");
 import { sendToMiddleware } from "./api.js";
 import { WeaponConfigApp } from "./weapon-config.js";
 
 Hooks.on(
     "getItemSheetHeaderButtons",
     (sheet, buttons) => {
+
+        console.log("Item sheet hook fired");
 
         if (!game.user.isGM) return;
 

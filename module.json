@@ -13,7 +13,10 @@
     }
   ],
   "esmodules": [
-    "scripts/main.js"
+    "scripts/main.js",
+    "scripts/api.js",
+    "scripts/hooks.js",
+    "scripts/weapon-config.js"
   ],
   "styles": [
     "styles/cursed-weapon.css"
